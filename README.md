@@ -1,0 +1,1 @@
+# geminiApi-anki_cards_creator
